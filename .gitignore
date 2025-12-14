@@ -1,0 +1,21 @@
+node_modules/
+__pycache__/
+*.pyc
+venv/
+.env
+.env.local
+build/
+dist/
+*.log
+.DS_Store
+
+# Scripts de setup (ne pas versionner)
+setup-taskflow.sh
+setup-frontend.sh
+setup-docker.sh
+docker-compose.yml.old
+docker-compose.yml.backup
+
+# Fichiers de backup
+*.backup
+*.old
